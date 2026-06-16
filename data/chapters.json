@@ -1,0 +1,59 @@
+{
+  "title": "钻井井控与井下作业井控习题集",
+  "subtitle": "井控专项习题练习",
+  "pdfOffset": 6,
+  "sections": [
+    {
+      "id": "basic",
+      "title": "井控基础知识复习题",
+      "icon": "book",
+      "chapters": [
+        {"id": "ch01", "title": "第一章 绪论", "bookStart": 3, "bookEnd": 3},
+        {"id": "ch02", "title": "第二章 压力", "bookStart": 4, "bookEnd": 8},
+        {"id": "ch03", "title": "第三章 地层压力检测", "bookStart": 9, "bookEnd": 13},
+        {"id": "ch04", "title": "第四章 井控设计", "bookStart": 14, "bookEnd": 14},
+        {"id": "ch05", "title": "第五章 溢流的原因、检测与预防", "bookStart": 15, "bookEnd": 22},
+        {"id": "ch06", "title": "第六章 关井程序", "bookStart": 23, "bookEnd": 27},
+        {"id": "ch07", "title": "第七章 气体的膨胀和运移", "bookStart": 28, "bookEnd": 30},
+        {"id": "ch08", "title": "第八章 压井工艺", "bookStart": 31, "bookEnd": 38},
+        {"id": "ch09", "title": "第九章 井控设备概述", "bookStart": 39, "bookEnd": 39},
+        {"id": "ch10", "title": "第十章 环形防喷器", "bookStart": 40, "bookEnd": 41},
+        {"id": "ch11", "title": "第十一章 闸板防喷器", "bookStart": 42, "bookEnd": 45},
+        {"id": "ch12", "title": "第十二章 液压防喷器的控制装置", "bookStart": 46, "bookEnd": 51},
+        {"id": "ch13", "title": "第十三章 节流与压井管汇", "bookStart": 52, "bookEnd": 54},
+        {"id": "ch14", "title": "第十四章 井控装置现场安装、试压与维护", "bookStart": 55, "bookEnd": 56},
+        {"id": "ch15", "title": "第十五章 硫化氢的危害、防护和监测", "bookStart": 57, "bookEnd": 66}
+      ]
+    },
+    {
+      "id": "drilling",
+      "title": "钻井井控综合试题样卷",
+      "icon": "drill",
+      "chapters": [
+        {"id": "drill-j", "title": "初级钻井井控", "bookStart": 67, "bookEnd": 76},
+        {"id": "drill-m", "title": "中级钻井井控", "bookStart": 77, "bookEnd": 91},
+        {"id": "drill-s", "title": "高级钻井井控", "bookStart": 92, "bookEnd": 112}
+      ]
+    },
+    {
+      "id": "workover",
+      "title": "井下作业井控综合试题样卷",
+      "icon": "workover",
+      "chapters": [
+        {"id": "wo-j", "title": "初级井下作业井控", "bookStart": 113, "bookEnd": 122},
+        {"id": "wo-m", "title": "中级井下作业井控", "bookStart": 123, "bookEnd": 132},
+        {"id": "wo-s", "title": "高级井下作业井控", "bookStart": 133, "bookEnd": 144}
+      ]
+    },
+    {
+      "id": "answers",
+      "title": "参考答案",
+      "icon": "key",
+      "chapters": [
+        {"id": "ans-basic", "title": "井控基础知识复习题答案", "bookStart": 145, "bookEnd": 157},
+        {"id": "ans-drill", "title": "钻井井控综合试题样卷答案", "bookStart": 158, "bookEnd": 160},
+        {"id": "ans-workover", "title": "井下作业井控综合试题样卷答案", "bookStart": 161, "bookEnd": 164}
+      ]
+    }
+  ]
+}

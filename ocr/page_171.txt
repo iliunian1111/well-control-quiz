@@ -1,0 +1,22 @@
+DocumentgeneratedbyAnna'sArchivearound2023-2024aspartof theDuXiucollection
+(https://annas-blog.org/duxiu-exclusive.html).
+Imageshavebeenlosslesslyembedded.Informationabout theoriginalfilecanbefound inPDFattachments.Somestats(moreinthe
+PDF attachments):
+{
+"filename":"6ZK75LqV5LqV5o6n5LiO5LqV5LiL5L2c5Lia5LqV5o6n5Lmg6aKY6ZuGXzEzMTI0MzM3LnppcA=="，
+"filename_decoded":
+"\u94bb\u4e95\u4e95\u63a7\u4e0e\u4e95\u4e0b\u4f5c\u4e1a\u4e95\u63a7\u4e60\u9898\u96c6_13124337.zip",
+"filesize":13232056,
+"md5":"5e3b60afa4c8e6988e7eb0abf522a012",
+"header_md5":"349b476a3849ead13d3b346025984166",
+"sha1":"d41c7868803f6241477237142b8a22b8f297b19b",
+"crc32":677747843
+"zip_password":,
+"uncompressed_size":13929286,
+"pdg_dir_name:"\u256b\u03a9\u255b\u00ab\u255b\u00ab\u2510\u256a\u2559\u03b4\u255b\u00ab\u2567\u252c\u256b\u2248\u25
+65\u2561\u255b\u00ab\u2510\u256a\u2567\u2591\u2560\u0393\u255d\u00bb_13124337",
+"pdg_main_pages_found":164
+"pdg_main_pages_max":164,
+"total_pages":170,
+"total_pixels":1073689344,
+"pdf_generation_missing_pages":false

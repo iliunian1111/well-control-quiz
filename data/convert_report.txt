@@ -1,0 +1,9 @@
+校验完成: 57/64 个章节板块完全匹配
+需关注 7 处:
+  - ch02 [single]: 解析 45 题 / 答案 46 题 (short)
+  - ch08 [calc]: 解析 7 题 / 答案 4 题 (over)
+  - ch12 [judge]: 解析 50 题 / 答案 51 题 (short)
+  - ch15 [short]: 解析 22 题 / 答案 23 题 (short)
+  - drill-j [single]: 解析 79 题 / 答案 80 题 (short)
+  - drill-j [calc]: 解析 4 题 / 答案 2 题 (over)
+  - drill-s [calc]: 解析 3 题 / 答案 2 题 (over)
